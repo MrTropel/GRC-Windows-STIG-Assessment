@@ -1,5 +1,10 @@
 # GRC Lab: Windows 11 STIG Compliance Assessment
 
+![SCAP Compliance Checker](https://img.shields.io/badge/SCAP%20Compliance%20Checker-v5.14.1-blue)
+![DISA STIG](https://img.shields.io/badge/DISA%20STIG-v2r9-green)
+![Compliance Score](https://img.shields.io/badge/Compliance%20Score-29.4%25-red)
+![Author](https://img.shields.io/badge/Author-Jacob%20Romero-lightgrey)
+
 **Author:** Jacob Romero  
 **Date:** July 2026  
 **Tools:** SCAP Compliance Checker (SCC) v5.14.1, SimpleRisk, Microsoft Excel  
